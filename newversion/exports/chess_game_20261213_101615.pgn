@@ -1,0 +1,9 @@
+[Event "Python Chess (BVB)"]
+[Site "Local Python App"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "Stockfish (3250)"]
+[Black "Stockfish (3250)"]
+[Result "1/2-1/2"]
+
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. O-O Bg7 5. Bxc6 bxc6 6. Re1 Qc7 7. e5 f6 8. d4 cxd4 9. exf6 Nxf6 10. Qxd4 Nh5 11. Qc5 d6 12. Qc4 e6 13. Nc3 O-O 14. Nb5 Qd7 15. Nbd4 Qf7 16. Be3 e5 17. Qxf7+ Rxf7 18. Nxc6 Rc7 19. Na5 Rxc2 20. Rec1 Rxb2 21. Nc4 e4 22. Nxd6 exf3 23. Rxc8+ Rxc8 24. Nxc8 Rc2 25. Rc1 Rxc1+ 26. Bxc1 a6 27. gxf3 Be5 28. Ne7+ Kf7 29. Nc6 Bf4 30. Bxf4 Nxf4 31. a4 Nd3 32. Kg2 Ke6 33. Nb8 Nb4 34. a5 Kf5 35. Kg3 g5 36. f4 gxf4+ 37. Kh3 Kg5 38. f3 h6 39. Kg2 Kf5 40. Kh3 Kg5 41. Kg2 Kf6 42. Kh3 h5 43. Nd7+ Kg6 44. Nc5 Kg5 45. Kg2 Nc6 46. Nxa6 Nxa5 47. Nb4 Nc4 48. Kf1 Ne5 49. Kg2 Kf6 50. Na6 Nd3 51. Kf1 Ke5 52. Kg2 Kd4 53. Nc7 Ke3 54. Nd5+ Ke2 55. Nc3+ Ke3 56. Nd5+ Ke2 57. Nc3+ Ke3 58. Nd5+ Ke2 59. Nc3+ Ke3 60. Nd5+ Ke2 61. Nc3+ Ke3 62. Nd5+ 1/2-1/2
